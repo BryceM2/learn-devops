@@ -14,23 +14,28 @@ The "Welcome Message" of the website is boring. You need to update it to somethi
 
 ## Steps
 
-1.  **Open the Project**:
-    *   Open GitHub Desktop.
-    *   Go to `File` -> `Add Local Repository` and select the folder where this project lives.
+1.  **Fork and Clone the Repository**:
+    *   **Fork**: Go to the original repository on GitHub (the one your friend gave you). Click the "Fork" button in the top right. This creates your own copy on GitHub.
+    *   **Clone**: Open GitHub Desktop. Click `File` -> `Clone Repository`. Find your forked repository (it should be under "Your Repositories"). Click "Clone" and choose where to save it on your computer.
+    *   *Why Fork?* This gives you your own copy to experiment with. You can break things without affecting the original!
 
-2.  **Create a "Branch" (The Safe Copy)**:
+2.  **Open the Project**:
+    *   In GitHub Desktop, the project should already be open (from the clone step above).
+    *   If not, go to `File` -> `Add Local Repository` and select the folder where you cloned the project.
+
+3.  **Create a "Branch" (The Safe Copy)**:
     *   In GitHub Desktop, look for the "Current Branch" button (usually at the top).
     *   Click `New Branch`.
     *   Name it `update-welcome-message`.
     *   *Why?* This creates a parallel universe for your code. If you break everything here, the main app is still safe.
 
-3.  **Make the Change**:
+4.  **Make the Change**:
     *   Open the file `app/config.py` in your code editor Cursor.
     *   Find the `WELCOME_MESSAGE` line.
     *   Change the text to: `"System Operational: Ready for Cloud Deployment!"`
     *   Save the file.
 
-4.  **Verify the Change (Run the App)**:
+5.  **Verify the Change (Run the App)**:
     *   Before we save this to history, let's make sure it actually works.
     *   Open the Terminal in Cursor (`Terminal` -> `New Terminal`).
     *   **First-time setup**: Install `mise` (if you haven't already):
@@ -50,12 +55,12 @@ The "Welcome Message" of the website is boring. You need to update it to somethi
     *   You should see your new message!
     *   *Stop the app*: Click in the terminal and press `Ctrl+C`.
 
-5.  **Save ("Commit") the Change**:
+6.  **Save ("Commit") the Change**:
     *   Go back to GitHub Desktop. You should see your change listed on the left!
     *   In the bottom left box, type a summary: "Update welcome message".
     *   Click **Commit**. This saves a "checkpoint."
 
-6.  **Submit for Review ("Pull Request")**:
+7.  **Submit for Review ("Pull Request")**:
     *   Click **Publish Branch** (or "Push"). This sends your branch to GitHub.com.
     *   Click **Create Pull Request** (PR).
     *   This will open a webpage. Click "Create Pull Request".
