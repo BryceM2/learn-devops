@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     APP_NAME: str = "SysAdmin Board"
-    WELCOME_MESSAGE: str = "Welcome to the SysAdmin Status Board! System is nominal."
+    WELCOME_MESSAGE: str = "System Operational: Ready for Cloud Deployment!"
     API_KEY: str = "default-insecure-key"  # Students will change this later
 
     # Simulation settings
